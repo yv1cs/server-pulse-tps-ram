@@ -1,0 +1,12 @@
+# Intervallo di aggiornamento in tick (20 tick = 1 secondo).
+update-interval-ticks: 20
+
+# Soglie colore TPS: sotto 15 rosso, da 15 giallo, da 18 verde.
+tps:
+  yellow-at: 15.0
+  green-at: 18.0
+
+# Percentuali RAM utilizzata: fino al 70% verde, fino all'85% giallo, oltre rosso.
+ram:
+  yellow-at-percent: 70.0
+  red-at-percent: 85.0
